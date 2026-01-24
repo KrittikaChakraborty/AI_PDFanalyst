@@ -1,0 +1,36 @@
+# -------- Python --------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# -------- Virtual Environments --------
+.venv/
+venv/
+env/
+
+# -------- Environment variables --------
+.env
+
+# -------- Vector Databases --------
+vectors/
+chroma/
+chromadb/
+*.sqlite3
+
+# -------- Streamlit --------
+.streamlit/
+
+# -------- Uploaded / Generated Files --------
+frontend/data/pdfs/
+*.pdf
+*.pptx
+
+# -------- OS --------
+.DS_Store
+Thumbs.db
+
+# -------- IDE --------
+.vscode/
+.idea/
